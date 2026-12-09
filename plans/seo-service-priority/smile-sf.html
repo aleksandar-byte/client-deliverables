@@ -153,10 +153,6 @@ body{background:var(--bg);padding:32px 22px 50px;color:var(--ink);font-family:In
     .scheduler-engagement{margin:24px 0 0;color:var(--ink-2)}
     .scheduler-engagement h3{font:600 19px/1.35 Fraunces,Georgia,serif;color:var(--ink);margin:0 0 6px}
     .scheduler-period{font-size:13px;line-height:1.65;margin:0 0 12px}
-    .scheduler-engagement .engagement-table{min-width:0}
-    .engagement-table tbody th{width:auto;min-width:0;font-weight:500}
-    .engagement-table tr>:not(:first-child){text-align:right;white-space:nowrap}
-    @media(max-width:700px){.engagement-table th,.engagement-table td{padding:8px 6px}.engagement-table thead th:first-child{white-space:normal}}
 .search-performance>h2{margin-top:0}
     .search-performance .client-plan-intro{margin-bottom:12px;color:var(--ink-2);font-size:14px;line-height:1.55}
     .search-performance .client-plan-intro strong{color:var(--ink);font-size:17px;font-weight:700}
@@ -216,12 +212,10 @@ body{background:var(--bg);padding:32px 22px 50px;color:var(--ink);font-family:In
   <section class="scheduler-engagement" id="scheduler-engagement" aria-labelledby="scheduler-engagement-title">
     <h3 id="scheduler-engagement-title">Scheduler clicks</h3>
     <p class="scheduler-period">GA4 &middot; September 28&ndash;October 8 vs. November 23&ndash;December 3, 2026 &middot; Eight Monday&ndash;Thursday workdays per period.</p>
-    <div class="benchmark-table-wrap">
-      <table class="benchmark-table engagement-table" aria-label="Website scheduler clicks">
-        <thead><tr><th scope="col">Channel</th><th scope="col">Earlier</th><th scope="col">Latest</th><th scope="col">Change</th></tr></thead>
-        <tbody><tr><th scope="row">All website channels</th><td>6</td><td>12</td><td><strong>+100%</strong></td></tr><tr><th scope="row">Organic Search</th><td>4</td><td>8</td><td><strong>+100%</strong></td></tr></tbody>
-      </table>
-    </div>
+    <ul class="campaign-priorities">
+      <li>Clicks across all website channels rose <strong>100%</strong> (6 to 12 clicks).</li>
+      <li>Clicks from Organic Search rose <strong>100%</strong> (4 to 8 clicks).</li>
+    </ul>
     <p class="benchmark-note"><strong>Call buttons.</strong> Click data is unavailable in GA4 for both periods.</p>
   </section>
 
