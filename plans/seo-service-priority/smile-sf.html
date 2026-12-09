@@ -130,6 +130,17 @@ body{background:var(--bg);padding:32px 22px 50px;color:var(--ink);font-family:In
 
     .latest-month-note{max-width:82ch;margin:0 0 16px;padding:12px 15px;border-left:3px solid #25819a;background:#edf5f9;color:#355469}
     .latest-month-note p{margin:0;font-size:13px;line-height:1.65}
+
+    .organic-traffic-chart{max-width:82ch;margin:20px 0 24px;padding:15px 16px 12px;border:1px solid var(--line);border-radius:9px;background:#f7fafc;color:#355469}
+    .organic-traffic-chart figcaption{display:grid;gap:4px;font-size:12px;line-height:1.5}
+    .organic-traffic-chart figcaption strong{font-size:15px;color:var(--ink)}
+    .organic-traffic-chart ol{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(5px,2vw,18px);margin:13px 0 11px;padding:0;text-align:center}
+    .organic-traffic-chart li{display:grid;grid-template-rows:8.5rem auto;gap:7px;min-width:0}
+    .traffic-month{grid-row:2;font-size:11px;text-decoration:none}
+    .traffic-column{grid-row:1;display:flex;align-items:flex-end;justify-content:center;border-bottom:1px solid #cadce7}
+    .traffic-bar{width:min(100%,46px);height:var(--bar-height);position:relative;display:block;background:#25819a;border-radius:4px 4px 0 0}
+    .traffic-value{position:absolute;bottom:calc(100% + 3px);left:50%;transform:translateX(-50%);font:600 11px/1.1 Inter,system-ui,sans-serif;color:var(--ink)}
+    .organic-traffic-chart>p{margin:0;font-size:11px;line-height:1.5}
     .search-performance>h2{margin-top:0}
     .search-performance .client-plan-intro{margin-bottom:8px}
     .search-performance .campaign-priorities{max-width:92ch}
@@ -162,7 +173,22 @@ body{background:var(--bg);padding:32px 22px 50px;color:var(--ink);font-family:In
     <p><strong>Latest month.</strong> Google&rsquo;s November core ranking update (November 10&ndash;24) likely contributed to organic traffic fluctuations from November 8 to December 7. Lower branded search demand also contributed, with fewer impressions and clicks from branded searches than in the previous month. <a href="https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc" target="_blank" rel="noopener noreferrer">Google update notice</a> &middot; <a href="https://client-report-orchestrator.vercel.app/clients/smile-sf/reports/1517" target="_blank" rel="noopener noreferrer">One-month performance report</a></p>
   </aside>
 
-  <p class="client-intro">Branded search fell by roughly half. Commercial search was up modestly from a small base. The Invisalign page went from <strong>2 to 8 organic clicks</strong>, and the pediatric dentistry page brought in <strong>6 clicks</strong> in the latest three months. <a href="https://docs.google.com/document/d/1s2G1xkKocw5bQ_A-rtcrJO6ySgO3ZTf2WyvcPJhttog/edit?tab=t.8g419labog6w#heading=h.42jo0k4k6n5g" target="_blank" rel="noopener noreferrer">Search overview</a></p>
+  <p class="client-intro">Branded search clicks fell <strong>47%</strong> (68 to 36). Commercial search clicks rose <strong>114%</strong> (7 to 15), from a small base. Organic clicks to the Invisalign page rose <strong>300%</strong> (2 to 8). Pediatric dentistry also drew organic traffic (6 clicks). <a href="https://docs.google.com/document/d/1s2G1xkKocw5bQ_A-rtcrJO6ySgO3ZTf2WyvcPJhttog/edit?tab=t.8g419labog6w#heading=h.42jo0k4k6n5g" target="_blank" rel="noopener noreferrer">Search overview</a></p>
+  <figure class="organic-traffic-chart" id="organic-traffic-chart" aria-labelledby="organic-traffic-title">
+    <figcaption>
+      <strong id="organic-traffic-title">Organic search traffic by month</strong>
+      <span>GA4 Organic Search users &middot; June&ndash;November 2026</span>
+    </figcaption>
+    <ol role="list">
+      <li><abbr class="traffic-month" title="June 2026">Jun</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:87.67%"><span class="traffic-value">263</span></span></span></li>
+      <li><abbr class="traffic-month" title="July 2026">Jul</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:71.67%"><span class="traffic-value">215</span></span></span></li>
+      <li><abbr class="traffic-month" title="August 2026">Aug</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:75.33%"><span class="traffic-value">226</span></span></span></li>
+      <li><abbr class="traffic-month" title="September 2026">Sep</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:77.00%"><span class="traffic-value">231</span></span></span></li>
+      <li><abbr class="traffic-month" title="October 2026">Oct</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:70.67%"><span class="traffic-value">212</span></span></span></li>
+      <li><abbr class="traffic-month" title="November 2026">Nov</abbr><span class="traffic-column"><span class="traffic-bar" style="--bar-height:52.00%"><span class="traffic-value">156</span></span></span></li>
+    </ol>
+    <p><a href="https://client-report-orchestrator.vercel.app/clients/smile-sf/reports/1503" target="_blank" rel="noopener noreferrer">Six-month performance report</a></p>
+  </figure>
   <p class="client-plan-intro"><strong>Three months vs. the previous three months</strong><br>September 8&ndash;December 7 vs. June 9&ndash;September 7, 2026</p>
   <ul class="campaign-priorities">
     <li><strong>Pediatric dentistry.</strong> The site averaged <strong>9th</strong> for &ldquo;pediatric dentist near San Francisco&rdquo; and received <strong>4 clicks</strong> from that search.</li>
